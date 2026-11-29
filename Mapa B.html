@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_006b930fd549d91adc1d45332657c0b6 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_006b930fd549d91adc1d45332657c0b6" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_006b930fd549d91adc1d45332657c0b6 = L.map(
+                "map_006b930fd549d91adc1d45332657c0b6",
+                {
+                    center: [50.98995, 4.0189],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_a776445c996cbde3d3c02f1bd3ef4f81 = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "Tiles \u0026copy; Esri \u0026mdash; Source: Esri, DeLorme, NAVTEQ, USGS, and others",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a776445c996cbde3d3c02f1bd3ef4f81.addTo(map_006b930fd549d91adc1d45332657c0b6);
+        
+    
+            tile_layer_a776445c996cbde3d3c02f1bd3ef4f81.addTo(map_006b930fd549d91adc1d45332657c0b6);
+        
+    
+            var marker_c07f1310465fd96849abd4d6d0141f8b = L.marker(
+                [50.0782, 8.2398],
+                {
+}
+            ).addTo(map_006b930fd549d91adc1d45332657c0b6);
+        
+    
+            var icon_71d449c5cab45d8b76167c5c89e0d551 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "pink",
+  "iconColor": "white",
+  "icon": "flag-checkered",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f2023c5dd401d6840f43722c22d0a9b8 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_b00b5bd5af38850cccdd2b82e21bee93 = $(`<div id="html_b00b5bd5af38850cccdd2b82e21bee93" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 230px; text-align: center;">         <h2 style="color: #00A19B; margin: 0 0 8px 0;">Nico Rosberg</h2>         <img src="https://amazingcarsanddrives.com/wp-content/uploads/2025/06/Nico-Rosberg-2.jpg" width="200" style="border-radius: 8px;">         <ul style="text-align: left; padding-left: 20px;">             <li><b>Escudería:</b> Mercedes AMG Petronas</li>             <li><b>Lugar de nacimiento:</b> Wiesbaden, Alemania</li>             <li><b>Puntaje total 2016:</b> <span style="color: red; font-size: 16px;"><b>385</b></span></li>         </ul>     </div>     </div>`)[0];
+                popup_f2023c5dd401d6840f43722c22d0a9b8.setContent(html_b00b5bd5af38850cccdd2b82e21bee93);
+            
+        
+
+        marker_c07f1310465fd96849abd4d6d0141f8b.bindPopup(popup_f2023c5dd401d6840f43722c22d0a9b8)
+        ;
+
+        
+    
+    
+            marker_c07f1310465fd96849abd4d6d0141f8b.bindTooltip(
+                `<div>
+                     Nico Rosberg
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_c07f1310465fd96849abd4d6d0141f8b.setIcon(icon_71d449c5cab45d8b76167c5c89e0d551);
+            
+    
+            var marker_69a48995c19153a61df651bebef9f6e1 = L.marker(
+                [51.9017, -0.202],
+                {
+}
+            ).addTo(map_006b930fd549d91adc1d45332657c0b6);
+        
+    
+            var icon_198d0b35d0cb16ffcb253c4656ab6c57 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "trophy",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1b90dccf41984248f0b6bf74e364c8b3 = L.popup({
+  "maxWidth": 280,
+});
+
+        
+            
+                var html_5a106cd464cf96a769a9028d2282d052 = $(`<div id="html_5a106cd464cf96a769a9028d2282d052" style="width: 100.0%; height: 100.0%;">     <div style="font-family: Arial; width: 230px; text-align: center;">         <h2 style="color: #00A19B; margin: 0 0 8px 0;">Lewis Hamilton</h2>         <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Lewis_Hamilton_2016_Malaysia_2.jpg?width=300" width="200" style="border-radius: 8px;">         <ul style="text-align: left; padding-left: 20px;">             <li><b>Escudería:</b> Mercedes AMG Petronas</li>             <li><b>Lugar de nacimiento:</b> Stevenage, Inglaterra</li>             <li><b>Puntaje total 2016:</b> <span style="color: red; font-size: 16px;"><b>380</b></span></li>         </ul>     </div>     </div>`)[0];
+                popup_1b90dccf41984248f0b6bf74e364c8b3.setContent(html_5a106cd464cf96a769a9028d2282d052);
+            
+        
+
+        marker_69a48995c19153a61df651bebef9f6e1.bindPopup(popup_1b90dccf41984248f0b6bf74e364c8b3)
+        ;
+
+        
+    
+    
+            marker_69a48995c19153a61df651bebef9f6e1.bindTooltip(
+                `<div>
+                     Lewis Hamilton
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_69a48995c19153a61df651bebef9f6e1.setIcon(icon_198d0b35d0cb16ffcb253c4656ab6c57);
+            
+    
+            tile_layer_a776445c996cbde3d3c02f1bd3ef4f81.addTo(map_006b930fd549d91adc1d45332657c0b6);
+        
+    
+                marker_c07f1310465fd96849abd4d6d0141f8b.setIcon(icon_71d449c5cab45d8b76167c5c89e0d551);
+            
+    
+                marker_69a48995c19153a61df651bebef9f6e1.setIcon(icon_198d0b35d0cb16ffcb253c4656ab6c57);
+            
+</script>
+</html>
