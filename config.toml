@@ -1,0 +1,8 @@
+.streamlit/config.toml
+[theme]
+primaryColor = "#99181c"
+backgroundColor = "#ececec"
+secondaryBackgroundColor = "#E8E3D9"
+font = "sans serif"
+codeFont = "JetBrains Mono:https://fonts.googleapis.com/css2?family=JetBrains+Mono&display=swap"
+textColor = "#213CB5"
